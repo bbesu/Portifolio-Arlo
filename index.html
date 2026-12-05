@@ -1,194 +1,418 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portifolio</title>
     <link rel="stylesheet" href="./css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jacquard+24&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&family=Press+Start+2P&display=swap"
+        rel="stylesheet">
+        <script src="./js/paginas.js" defer></script>
 </head>
+
 <body>
     <!--Inicio-->
     <div class="pagina" id="pg1">
         <header class="cabecalho">
-                <h1>@paleocaleb <font size="4rem">☢︎</font> Inicio</h1>
+            <h1>@paleocaleb <font size="4rem">☢︎</font> Inicio</h1>
             <ul>
-                <!--minimizar--> 
-                <li><button href="/index.html">__</button></li> 
-                <!--tela cheia--> 
+                <!--minimizar-->
+                <li><button href="/index.html">__</button></li>
+                <!--tela cheia-->
                 <li><button href="/index.html">[ ]</button></li>
-                <!--sair--> 
-                <a href="#pg1"><li><button>X</button></li></a>
+                <!--sair-->
+                <a href="#pg1">
+                    <li><button>X</button></li>
+                </a>
 
             </ul>
         </header>
-        <main>
+        <main id="pg1">
             <!--Normal-->
-            <section class="folder">
+            <section id="fol-pg2" class="folder">
                 <a href="#pg2">
-                <div class="quadrado">
-                    <img src="./imagens/icon/texto.ico" width="100px" height="100px" alt="Normal">
-                </div>
-                <div class="retangulo">
-                    <p>Semi-realista/Anime</p>
-                </div>
+                    <div class="quadrado">
+                        <img src="./imagens/icon/texto.ico" width="100px" height="100px" alt="Normal">
+                    </div>
+                    <div class="retangulo">
+                        <p>Semi-realista/Anime</p>
+                    </div>
                 </a>
             </section>
             <!--Chibi-->
-            <section class="folder">
+            <section id="fol-pg3" class="folder">
                 <a href="#pg3">
+                    <div class="quadrado">
+                        <img src="./imagens/icon/tinta.ico" width="100px" height="100px" alt="Chibi">
+                    </div>
+                    <div class="retangulo">
+                        <p>Chibi</p>
+                    </div>
+                </a>
+            </section>
+            <!--Sobre mim-->
+            <section id="fol-pg4" class="folder">
+                <a href="#pg4">
+                    <div class="quadrado">
+                        <img src="./imagens/icon/folder-sangue.ico" width="100px" height="100px" alt="Sobre mim">
+                    </div>
+                    <div class="retangulo">
+                        <p>Sobre mim</p>
+                    </div>
+                </a>
+            </section>
+            <!--Termos e condições-->
+            <section id="fol-pg5" class="folder">
+                <a href="#pg5">
+                    <div class="quadrado">
+                        <img src="./imagens/icon/folder-termos.ico" width="100px" height="100px"
+                            alt="Termos e condições">
+                    </div>
+                    <div class="retangulo">
+                        <p>Termos e condições</p>
+                    </div>
+                </a>
+            </section>
+        </main>
+    </div>
+    <!--Normal // preços e tabela-->
+    <div class="pagina" id="pg2">
+        <header class="cabecalho">
+            <h1>@paleocaleb <font size="4rem">☢︎</font> Anime</h1>
+            <ul>
+                <!--minimizar-->
+                <li><button href="./index.html">__</button></li>
+                <!--tela cheia-->
+                <li><button href="/index.html">[ ]</button></li>
+                <!--sair-->
+                <a id="fol-pg12" href="#pg1">
+                    <li><button>X</button></li>
+                </a>
+
+            </ul>
+        </header>
+        
+        <main>
+            <!--Normal-->
+            
+            <section class="folder">
+                <a id="abrir-modal" href="#pg2">
+                    <div class="quadrado">
+                        <img src="./imagens/icon/texto.ico" width="100px" height="100px" alt="Normal">
+                    </div>
+                    <div class="retangulo">
+                        <p>Tabela de preço</p>
+                    </div>
+                </a>
+
+                                <dialog id="modal">
+                    <div class="pagina">
+                        <header class="cabecalho">
+                            <h1>@paleocaleb <font size="4rem">☢︎</font> Anime</h1>
+                            <ul>
+                                <!--minimizar-->
+                                <li><button href="./index.html">__</button></li>
+                                <!--tela cheia-->
+                                <li><button href="/index.html">[ ]</button></li>
+                                <!--sair-->
+                                <a id="fechar-modal">
+                                    <li><button>X</button></li>
+                                </a>
+                            </ul>
+                        </header>
+                        <section>
+                            <h3 class="aparecer">Tabela de Preço - Anime/Semirealista</h3>
+                            <h3 class="sumir">Tabela de Preço</h3>
+                            <p>Mds desenhos maravilhosos wow</p>
+                            <p>comprem >-<</p>
+                        </section>
+                    </div>
+                </dialog>
+                <script>
+                    const abrirModal = document.querySelector('#abrir-modal');
+                    const fecharModal = document.querySelector('#fechar-modal');
+                    const Modal = document.querySelector('#modal');
+
+                    abrirModal.addEventListener('click', () => {
+                        modal.showModal();
+                    })
+                    fecharModal.addEventListener('click', () => {
+                        modal.close();
+                    })
+                </script>
+            </section>
+            <!--Chibi-->
+            <section class="folder">
                 <div class="quadrado">
                     <img src="./imagens/icon/tinta.ico" width="100px" height="100px" alt="Chibi">
                 </div>
                 <div class="retangulo">
                     <p>Chibi</p>
                 </div>
-                </a>
             </section>
             <!--Sobre mim-->
             <section class="folder">
-                <a href="sobre-mim.html">
                 <div class="quadrado">
                     <img src="./imagens/icon/folder-sangue.ico" width="100px" height="100px" alt="Sobre mim">
                 </div>
                 <div class="retangulo">
                     <p>Sobre mim</p>
                 </div>
-                </a>
             </section>
             <!--Termos e condições-->
             <section class="folder">
-                <a href="#pg5">
                 <div class="quadrado">
                     <img src="./imagens/icon/folder-termos.ico" width="100px" height="100px" alt="Termos e condições">
                 </div>
                 <div class="retangulo">
                     <p>Termos e condições</p>
                 </div>
-                </a>
             </section>
         </main>
     </div>
+    <!--Chibi // preços e tabela-->
+    <div class="pagina" id="pg3">
+        <header class="cabecalho">
+            <h1>@paleocaleb <font size="4rem">☢︎</font> Chibi</h1>
+            <ul>
+                <!--minimizar-->
+                <li><button href="./index.html">__</button></li>
+                <!--tela cheia-->
+                <li><button href="/index.html">[ ]</button></li>
+                <!--sair-->
+                <a id="fol-pg13" href="#pg1">
+                    <li><button id="fol-pg1">X</button></li>
+                </a>
 
-<!--Sobre mim-->
+            </ul>
+        </header>
+        <main>
+            <!--Normal-->
+            <section class="folder">
+                <div class="quadrado">
+                    <img src="./imagens/icon/texto.ico" width="100px" height="100px" alt="Normal">
+                </div>
+                <div class="retangulo">
+                    <p>Tabela de preço</p>
+                </div>
+            </section>
+            <!--Chibi-->
+            <section class="folder">
+                <div class="quadrado">
+                    <img src="./imagens/icon/tinta.ico" width="100px" height="100px" alt="Chibi">
+                </div>
+                <div class="retangulo">
+                    <p>Chibi</p>
+                </div>
+            </section>
+            <!--Sobre mim-->
+            <section class="folder">
+                <div class="quadrado">
+                    <img src="./imagens/icon/folder-sangue.ico" width="100px" height="100px" alt="Sobre mim">
+                </div>
+                <div class="retangulo">
+                    <p>Sobre mim</p>
+                </div>
+            </section>
+            <!--Termos e condições-->
+            <section class="folder">
+                <div class="quadrado">
+                    <img src="./imagens/icon/folder-termos.ico" width="100px" height="100px" alt="Termos e condições">
+                </div>
+                <div class="retangulo">
+                    <p>Termos e condições</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <!--Sobre mim-->
     <div class="pagina" id="pg4">
         <header class="cabecalho">
-                <h1>@paleocaleb <font size="4rem">☢︎</font> Sobre</h1>
+            <h1>@paleocaleb <font size="4rem">☢︎</font> Sobre</h1>
             <ul>
-                <!--minimizar--> 
-                <li><button>__</button></li> 
-                <!--tela cheia--> 
+                <!--minimizar-->
+                <li><button>__</button></li>
+                <!--tela cheia-->
                 <li><button>[ ]</button></li>
-                <!--sair--> 
-                <a href="index.html"><li><button>X</button></li></a>
+                <!--sair-->
+                <a id="fol-pg14" href="#pg1">
+                    <li><button id="fol-pg1">X</button></li>
+                </a>
             </ul>
         </header>
         <main class="pg4">
             <!--Imagens Arlo-->
             <section class="sobre-mim">
-            <!--Cabecario -->
+                <!--Cabecario -->
                 <header class="pg4-img">
-                    <h1>Arlo Charlie <font size="3.5rem">☣︎</font> </h1>
-                <ul>
-                <!--minimizar--> 
-                <li><button>__</button></li> 
-                <!--tela cheia--> 
-                <li><button>[ ]</button></li>
-                <!--sair--> 
-                <a href="#pg4"><li><button>X</button></li></a>
-                </ul>
+                    <h1>Arlo Charlie <font size="3.5rem">☣︎</font>
+                    </h1>
+                    <ul>
+                        <!--minimizar-->
+                        <li><button>__</button></li>
+                        <!--tela cheia-->
+                        <li><button>[ ]</button></li>
+                        <!--sair-->
+                        <a href="#pg4">
+                            <li><button>X</button></li>
+                        </a>
+                    </ul>
                 </header>
-            <!--Imagens Arlo -->
-            <div class="perfil">
+                <!--Imagens Arlo -->
+                <div class="perfil">
 
-                    <img src="./imagens/arlocharlie.png" alt="Sobre mim">
-            </div>
-            <!--Coracao Vector-->
-            <div class="pg4-decoracao">
-                    <img src="./imagens/vector1.png" alt="Sobre mim">
-                    <img src="./imagens/dinossauro.png" alt="Sobre mim">
-            </div>
+                    <img src="./imagens/sobre/arlocharlie.png" alt="Sobre mim">
+                </div>
+                <!--Coracao Vector-->
+                <div class="pg4-decoracao">
+                    <img src="./imagens/sobre/vector1.png" alt="Sobre mim">
+                    <img src="./imagens/sobre/dinossauro.png" alt="Sobre mim">
+                </div>
             </section>
 
             <!--Trans flag-->
-             <section class="sobre">
-                                    <br>
-                    <img class="repeat" src="./imagens/transflag.png" alt="Sobre mim">
+            <section class="sobre">
+                <br>
+                <img class="repeat" src="./imagens/sobre/transflag.png" alt="Sobre mim">
 
                 <div class="quadrado">
                     <p> Oie! Prazer, sou conhecido como Arlo Charlie e sou artista tradicional :)</p>
-                    <p>Se você está procurando por um artista que possa desenhar um presente para um ente querido seu, uma ilustração para um personagem de RPG, seu ship ou personagem favorito, seu animalzinho de estimação, um autorretrato...então será um prazer trabalhar contigo! </p>
+                    <p>Se você está procurando por um artista que possa desenhar um presente para um ente querido seu,
+                        uma ilustração para um personagem de RPG, seu ship ou personagem favorito, seu animalzinho de
+                        estimação, um autorretrato...então será um prazer trabalhar contigo! </p>
                     <p>Interessado? Preencha o formulário abaixo e entre em contato comigo para encomendar uma arte!</p>
                 </div>
 
             </section>
 
-                <div class="flag"> 
-                    <small>Be gay do crimes</small>
-                </div>
+            <div class="flag">
+                <small>Be gay Do crimes</small>
+            </div>
 
-                        <!--Links-->
-                <div class="quadrado botao">
-                    <br>
-                    <br>
-                    <br>
-                    <br>
-                    <a class="botao-link" target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLSfIVjGn9n1IpIXtS5cpCWkvSA0nVZZFQxofptQfKIcncApAcQ/viewform?usp=publish-editor"><button class="botao-link">Venha encomendar!</button></a>
-                </div>
+            <!--Links-->
+            <div class="quadrado botao">
+                <br>
+                <br>
+                <br>
+                <br>
+                <a class="botao-link" target="_blank"
+                    href="https://docs.google.com/forms/d/e/1FAIpQLSfIVjGn9n1IpIXtS5cpCWkvSA0nVZZFQxofptQfKIcncApAcQ/viewform?usp=publish-editor"><button
+                        class="botao-link">Venha encomendar!</button></a>
+            </div>
 
-                <div class="separar">
-                    <br>
-                </div>
+            <div class="separar">
+                <br>
+            </div>
 
         </main>
-            <section class="social">
-                <ul>
-                    <!--Bluesky-->
-                    <li>
-                    <div class="links"> 
-                    <img class="logo-sky" src="./imagens/bsky.png" alt=""  width="50">
-                    <a href="https://bsky.app/profile/paleocannibal.bsky.social" target="_blank">@paleocannibal</a>
+        <section class="social">
+            <ul>
+                <!--Bluesky-->
+                <li>
+                    <div class="links">
+                        <img class="logo-sky" src="./imagens/social/bsky.png" alt="" width="50">
+                        <a href="https://bsky.app/profile/paleocannibal.bsky.social" target="_blank">@paleocannibal</a>
                     </div>
-                    </li>
-                    <!--tumblr-->
-                    <li>
-                    <div class="links"> 
-                    <img class="logo" src="./imagens/tumblr.png" alt="" width="50">
-                    <a href="https://www.tumblr.com/paleocaleb" target="_blank">@paleocaleb</a>
+                </li>
+                <!--tumblr-->
+                <li>
+                    <div class="links">
+                        <img class="logo" src="./imagens/social/tumblr.png" alt="" width="50">
+                        <a href="https://www.tumblr.com/paleocaleb" target="_blank">@paleocaleb</a>
                     </div>
-                    </li>
-                    <!--AO3-->
-                    <li>
-                    <div class="links"> 
-                    <img class="logo" src="./imagens/ao3.png" alt="" width="45">
-                    <a href="https://archiveofourown.org/users/Paleocaleb" target="_blank">@paleocaleb</a>
+                </li>
+                <!--AO3-->
+                <li>
+                    <div class="links">
+                        <img class="logo" src="./imagens/social/ao3.png" alt="" width="45">
+                        <a href="https://archiveofourown.org/users/Paleocaleb" target="_blank">@paleocaleb</a>
                     </div>
-                    </li>
-                                        <!--Bluesky-->
-                    <li>
-                    <div class="links"> 
-                    <img class="logo-sky" src="./imagens/bsky.png" alt=""  width="50">
-                    <a href="https://bsky.app/profile/paleocannibal.bsky.social" target="_blank">@paleocannibal</a>
+                </li>
+                <!--Bluesky-->
+                <li>
+                    <div class="links">
+                        <img class="logo-sky" src="./imagens/social/bsky.png" alt="" width="50">
+                        <a href="https://bsky.app/profile/paleocannibal.bsky.social" target="_blank">@paleocannibal</a>
                     </div>
-                    </li>
-                    <!--tumblr-->
-                    <li>
-                    <div class="links"> 
-                    <img class="logo" src="./imagens/tumblr.png" alt="" width="50">
-                    <a href="https://www.tumblr.com/paleocaleb" target="_blank">@paleocaleb</a>
+                </li>
+                <!--tumblr-->
+                <li>
+                    <div class="links">
+                        <img class="logo" src="./imagens/social/tumblr.png" alt="" width="50">
+                        <a href="https://www.tumblr.com/paleocaleb" target="_blank">@paleocaleb</a>
                     </div>
-                    </li>
-                    <!--AO3-->
-                    <li>
-                    <div class="links"> 
-                    <img class="logo" src="./imagens/ao3.png" alt="" width="45">
-                    <a href="https://archiveofourown.org/users/Paleocaleb" target="_blank"><p>@paleocaleb</p></a>
+                </li>
+                <!--AO3-->
+                <li>
+                    <div class="links">
+                        <img class="logo" src="./imagens/social/ao3.png" alt="" width="45">
+                        <a href="https://archiveofourown.org/users/Paleocaleb" target="_blank">
+                            <p>@paleocaleb</p>
+                        </a>
                     </div>
-                    </li>
-                </ul>
+                </li>
+            </ul>
+        </section>
+    </div>
+    <!--Termos e condições-->
+    <div class="pagina" id="pg5">
+        <header class="cabecalho">
+            <h1>@paleocaleb <font size="4rem">☢︎</font> Termos</h1>
+            <ul>
+                <!--minimizar-->
+                <li><button href="./index.html">__</button></li>
+                <!--tela cheia-->
+                <li><button href="/index.html">[ ]</button></li>
+                <!--sair-->
+                <a id="fol-pg15" href="#pg1">
+                    <li><button id="fol-pg1">X</button></li>
+                </a>
+
+            </ul>
+        </header>
+        <main>
+            <!--Normal-->
+            <section class="folder">
+                <div class="quadrado">
+                    <img src="./imagens/icon/texto.ico" width="100px" height="100px" alt="Normal">
+                </div>
+                <div class="retangulo">
+                    <p>Semi-realista/Anime</p>
+                </div>
             </section>
+            <!--Chibi-->
+            <section class="folder">
+                <div class="quadrado">
+                    <img src="./imagens/icon/tinta.ico" width="100px" height="100px" alt="Chibi">
+                </div>
+                <div class="retangulo">
+                    <p>Chibi</p>
+                </div>
+            </section>
+            <!--Sobre mim-->
+            <section class="folder">
+                <div class="quadrado">
+                    <img src="./imagens/icon/folder-sangue.ico" width="100px" height="100px" alt="Sobre mim">
+                </div>
+                <div class="retangulo">
+                    <p>Sobre mim</p>
+                </div>
+            </section>
+            <!--Termos e condições-->
+            <section class="folder">
+                <div class="quadrado">
+                    <img src="./imagens/icon/folder-termos.ico" width="100px" height="100px" alt="Termos e condições">
+                </div>
+                <div class="retangulo">
+                    <p>Termos e condições</p>
+                </div>
+            </section>
+        </main>
+    </div>
 
 </body>
+
 </html>

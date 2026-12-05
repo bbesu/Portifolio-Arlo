@@ -8,16 +8,41 @@ html {
 body {
     background-image: url('../imagens/leopard1.png');
       font-family: "Press Start 2P", system-ui;
+
 }
 .pagina {
-    width: 90dvw;
+     min-width: 320px;
     max-width: 800px;
     margin: 0 auto;
     background-color: #d8d8d8;
     color: #200096;
     box-shadow: 0 2px 4px #0000001a;
         margin-bottom: 25px;
+}
 
+.pagina#pg1 {
+    min-width: 320px;
+    max-width: 500px;
+    height: 350px;
+    background-color: #d8d8d8;
+    color: #200096;
+    box-shadow: 0 2px 4px #0000001a;
+        margin-bottom: 25px;
+}
+
+main#pg1{
+display: grid;
+  grid-template-columns: auto auto;
+  justify-content: center;
+  align-items: center;
+  gap: 4em;
+}
+
+.folder{
+    p{
+        text-align: center;
+        margin-top: 15px;
+    }
 }
 
 header {
@@ -40,12 +65,15 @@ header {
         height: 25px;
         width: 30px;
         background-color: #d8d8d8;
-        color: #200096;
-        border: none;
+        color: #2c2c2c;
         cursor: pointer;
         
+        button:hover{
+                    background-color: #746d96;
+        }
     }
     ul {
+
         list-style: none;
         display: flex;
         margin: 0;
@@ -68,7 +96,7 @@ display: grid;
 main.pg4 {
   display: grid;
   justify-content: space-around;
-  grid-template-columns: 18.75em 1fr ;
+  grid-template-columns: 18.75em 60% ;
   grid-template-rows:  25em  10em 1fr;
   padding: 35px;
   padding-bottom: 0px;
@@ -82,6 +110,9 @@ a:hover {
     color: #960000;
 }
 
+   .quadrado{
+    margin-right: 1vw;
+    }
 
 section {
        cursor: pointer;
@@ -166,6 +197,7 @@ section {
     }
 
 
+
     .logo-sky{
          position: relative;
         top: -15px;
@@ -194,7 +226,7 @@ section {
 }
 
 .flag{
-         background-image: url("../imagens/biflag.png");
+         background-image: url("../imagens/sobre/biflag.png");
          background-position: center;
          background-size: cover;
          display: flex;
@@ -207,9 +239,11 @@ section {
 }
 
  .repeat{
-     background-image: url("../imagens/transflag.png");
+     background-image: url("../imagens/sobre/transflag.png");
     background-repeat: repeat-y;
-    width: 25em;
+    align-self: center;
+    max-width: 95%;
+    width: 100%;
     height: 5em;    
 }
 
@@ -224,19 +258,18 @@ header.pg4-img {
     align-items: center;
     justify-content:Space-between;
     margin-top: 0;
+    margin: 0 auto;
 
     h1 {
-        font-family: Arial, sans-serif;
         line-height: 100px;
         font-size: 0.6rem;
         padding-left: 10px;
 
     }
     button {
-        height: 20px;
+        height: 25px;
         background-color: #d8d8d8;
         color: #200096;
-        border: none;
         cursor: pointer;
 
     }
@@ -257,6 +290,15 @@ p{
 
 .pagna#pg4{
     width: 50%;
+}
+
+.folder{
+    .quadrado{
+        img{
+            width: 50px;
+            height: auto;
+        }
+    }
 }
 
 .sobre-mim{
@@ -292,7 +334,7 @@ p{
 }
 
 .quadrado{
-
+max-width: 790px;
     font-size: 0.8rem;
     font-family: "Press Start 2P", system-ui;
     font-weight: 400;
@@ -304,7 +346,7 @@ p{
     justify-content: center;
 
       p{
-        margin-right: 2rem;
+        margin-right: 1vw;
         line-height: 1.5em;
                 cursor: text;
 
@@ -312,6 +354,7 @@ p{
 }
 
 .botao-link{
+    border: 0;
     display: flex;
      align-self: self-end;
           align-items: center;
@@ -341,15 +384,57 @@ p{
     top: -100px;
 }
 
-@media screen and (max-width: 600px) {
-    .pagina{
-    width: 90dvw;
+.sumir{
+    display: none;
 }
 
+@media screen and (max-width: 620px) {
+
+.sumir{
+    display: flex;
+}
+
+.aparecer{
+    display: none;
+}
+
+.flag, .repeat{
+    margin: 0 auto;
+}
+
+.pagina#pg1 {
+    width: 350px;
+    height: auto;
+}
+
+main#pg1{
+display: grid;
+  grid-template-columns: auto auto; 
+  justify-content: center;
+  align-items: center;
+  gap: 2.5em;
+}
+
+.pg4-img{
+        font-size: 0.6em;
+
+}
+
+header{
+        margin: 0 auto;
+    h1{
+        font-size: 0.5rem;
+    }
+}
 
     main.pg4 {
         grid-template-columns: 1fr;
         grid-template-rows: 1fr;
+            position: relative;
+    justify-content: center;
+    align-items: center;
+    left: 0;
+    right: 0;
     }
     .sobre-mim{
         width: 95%;
@@ -357,8 +442,8 @@ p{
     right: 0;
     }
 
-    .quadrado, .sobre{
-
+    .quadrado{
+        display: flex;
     font-size: 0.9em;
     font-family: "Press Start 2P", system-ui;
     font-weight: 400;
@@ -366,23 +451,8 @@ p{
       flex-wrap: wrap;
 
       p{
-        padding-left: 0;
+        margin-right: 10px;
       }
-    }
-
-
-    .repeat{
-      background-image: url("../imagens/transflag.png");
-    background-repeat: repeat-y;
-            width: 22em;
-            height: 7.5em;
-        }
-    .pg4-decoracao{
-        display: none;
-    }
-
-    br.vector{
-        display: none;
     }
 
     .links{
@@ -401,3 +471,33 @@ p{
     }
 }
 
+h3{
+    text-align: center;
+}
+
+dialog{
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    overflow: auto;   
+
+    .pagina{
+        padding: 0 auto;
+        margin: 0 auto;
+    }
+    background-color: #d8d8d8;
+    border: none;
+    header{
+        margin: 0 auto;
+        margin-top: -15px;
+    }
+}
+
+#pg2, #pg3, #pg4, #pg5{
+    display: none;
+}
+
+#pg1{
+    display: block;
+}
